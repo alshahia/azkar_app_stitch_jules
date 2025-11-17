@@ -1,0 +1,15 @@
+# See https://dart.dev/tools/pub/gitignore for more information.
+
+# Omit the .dart_tool/ directory.
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# IDE-specific files
+.idea/
+*.iml
+.vscode/
+
+# Environment-specific files
+android/local.properties
